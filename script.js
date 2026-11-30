@@ -1,8 +1,8 @@
 
 `// Configuração fixa do estudante (não pode ser alterada pela página)
 const CONFIG_ALUNO = {
-  turma: "9B", essa bocetinha
-  numeroChamada: 1,
+  turma: "9B", 
+  numeroChamada:018,
   apiUrl: "https://boletim-api.profbt.com.br"
 };
 
